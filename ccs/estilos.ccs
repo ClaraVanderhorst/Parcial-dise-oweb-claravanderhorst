@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+margin: 0;
+ background-color: #FFE3F5
+}
+header{
+color: rgb(211, 8, 110);
+width: 100%;
+
+}
+h1{
+margin-top: 0;
+text-align: left;
+}
+
+  section a{
+ margin: 10px;
+background-color: rgb(204, 102, 163);
+color: white;
+border-radius: 5px;
+padding: 10px 20px;
+text-decoration: none;
+display: inline-block;
+justify-content: baseline;
+
+
+}
+div {
+
+    width: 20%;
+}
